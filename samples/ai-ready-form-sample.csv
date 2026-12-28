@@ -1,4 +1,0 @@
-compound_id,channel,concentration_uM,response,unit,source_file,gate_status
-SYN-001,example,0.1,0.98,fraction,synthetic.csv,pass
-SYN-001,example,1.0,0.71,fraction,synthetic.csv,pass
-SYN-001,example,10.0,0.22,fraction,synthetic.csv,pass
